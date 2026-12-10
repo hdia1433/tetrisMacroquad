@@ -1,19 +1,22 @@
 #![allow(non_snake_case)]
 
-use rust_owl::{app::App, macroquad::{color::{GREEN, RED}, text::draw_text, window::{clear_background, next_frame}}};
+use rust_owl::{app::App, macroquad::{self, window::Conf}};
 
-fn main()
+fn windowConfig() -> Conf
 {
-    let app = App::newEx("Tetris").sFullscreen(false).sWindowSize(850, 850).done();
-    app.runManualLoop(aMain());
+    Conf
+    {
+        window_title: "Tetris".to_owned(),
+        window_height: 800,
+        window_width: 800,
+        window_resizable: false,
+        ..Default::default()
+    }
 }
 
-async fn aMain()
+#[macroquad::main(windowConfig())]
+async fn main()
 {
-    loop 
-    {
-        clear_background(RED);
-        draw_text("Tetris!", 20., 20., 30., GREEN);
-        next_frame().await
-    }
+    let app = App::new();
+    app.startGameLoop().await;
 }
