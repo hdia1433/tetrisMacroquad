@@ -1,7 +1,3 @@
-[package]
-name = "tetris"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
-macroquad = "0.4.16"
+[workspace]
+resolver = "3"
+members = ["tetrisCore", "tetrisDerive"]

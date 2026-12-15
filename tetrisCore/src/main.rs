@@ -8,7 +8,7 @@ mod components;
 
 use gameObjects::{Tetromino, TetrominoType};
 
-use crate::components::Drawable;
+use crate::components::{Drawable, Updatable};
 
 fn conf() -> Conf
 {
@@ -25,7 +25,7 @@ fn conf() -> Conf
 #[macroquad::main(conf)]
 async fn main()
 {
-    let tetrominos:[Tetromino; 7] = 
+    let mut tetrominos:[Tetromino; 7] = 
     [
         Tetromino::new([50, 50].into(), TetrominoType::T),
         Tetromino::new([150, 50].into(), TetrominoType::I),
@@ -40,9 +40,10 @@ async fn main()
     {
         clear_background(colors::BLACK);
 
-        for tetromino in &tetrominos
+        for tetromino in &mut tetrominos
         {
             tetromino.draw();
+            tetromino.update();
         }
 
         next_frame().await
