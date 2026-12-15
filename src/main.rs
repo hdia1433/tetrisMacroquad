@@ -1,4 +1,10 @@
-fn main()
+use macroquad::prelude::*;
+
+#[macroquad::main("Tetris")]
+async fn main()
 {
-    println!("Hello, world!");
+    loop 
+    {
+        next_frame().await
+    }
 }
