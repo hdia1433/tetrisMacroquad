@@ -1,4 +1,4 @@
-use crate::{maths::Vector2f, components::{Drawable, Updatable}};
+use crate::{maths::{Vector2f, Vector2i}, components::{Drawable, Updatable}};
 use macroquad::{color::colors, prelude::*};
 
 pub enum TetrominoType
@@ -37,15 +37,18 @@ impl Orientation
 pub struct Tetromino
 {
     position: Vector2f,
+    boardCoords: Vector2i,
+    boardPosition: Vector2f,
+    cellSize: f32,
     kind: TetrominoType,
     orientation: Orientation
 }
 
 impl Tetromino
 {
-    pub fn new(position: Vector2f, kind: TetrominoType) -> Self
+    pub fn new(boardCoords: Vector2i, boardPosition: Vector2f, cellSize: f32, kind: TetrominoType) -> Self
     {
-        Self { position, kind, orientation: Orientation::Up }
+        Self { position: boardPosition.clone() + (Vector2f::from(boardCoords.clone()) * cellSize), boardCoords, boardPosition, cellSize, kind, orientation: Orientation::Up }
     }
 }
 

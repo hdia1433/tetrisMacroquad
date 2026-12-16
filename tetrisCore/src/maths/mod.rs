@@ -1,3 +1,3 @@
-mod vector2f;
+mod vector2;
 
-pub use vector2f::Vector2f;
+pub use vector2::{Vector2f, Vector2i};

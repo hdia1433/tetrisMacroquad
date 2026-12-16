@@ -7,6 +7,8 @@ mod gameObjects;
 mod scenes;
 mod components;
 mod shapes;
+mod timings;
+mod communication;
 
 use crate::{components::{Drawable, Updatable}, scenes::GameScene};
 
