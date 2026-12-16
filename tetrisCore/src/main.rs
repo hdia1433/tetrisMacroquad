@@ -1,14 +1,12 @@
 #![allow(non_snake_case)]
 
-use macroquad::{color::colors, prelude::*};
+use macroquad::prelude::*;
 
 mod maths;
 mod gameObjects;
 mod scenes;
 mod components;
 mod shapes;
-
-use gameObjects::{Tetromino, TetrominoType};
 
 use crate::{components::{Drawable, Updatable}, scenes::GameScene};
 

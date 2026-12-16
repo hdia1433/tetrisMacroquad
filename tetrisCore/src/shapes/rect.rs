@@ -11,14 +11,19 @@ pub struct Rect
 
 impl Rect
 {
-    pub fn new(position: Vector2f, size: Vector2f) -> Self
-    {
-        Self {position, size, colour: [0, 0, 0, 0].into()}
-    }
-
-    pub fn newWithColour(position: Vector2f, size: Vector2f, colour: Color) -> Self
+    pub fn new(position: Vector2f, size: Vector2f, colour: Color) -> Self
     {
         Self {position, size, colour}
+    }
+
+    pub fn getPosition(&self) -> &Vector2f
+    {
+        &self.position
+    }
+
+    pub fn getSize(&self) -> &Vector2f
+    {
+        &self.size
     }
 }
 
