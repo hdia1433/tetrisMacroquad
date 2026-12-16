@@ -1,12 +1,15 @@
+use std::time::Duration;
+
 use macroquad::{color::colors, window::clear_background};
 use tetrisDerive::Scene;
-use crate::{components::{Drawable, Scene, Updatable}, shapes::{Line, Rect}};
+use crate::{components::{Drawable, Scene, Updatable}, shapes::{Line, Rect}, timings::Timer};
 
 #[derive(Scene)]
 pub struct GameScene
 {
     boardRect: Rect,
-    cellLines: [Vec<Line>; 2]
+    cellLines: [Vec<Line>; 2],
+    startDelay: Timer
 }
 
 impl GameScene
@@ -29,7 +32,10 @@ impl GameScene
             Line::new([x, boardRect.getPosition().y].into(), [x, boardRect.getPosition().y + boardRect.getSize().y].into(), 3., colors::BLACK)
         }).collect();
 
-        Self {boardRect, cellLines: [hCellLines, vCellLines]}
+        let mut startDelay = Timer::newAutoStart(Duration::new(1, 0));
+        startDelay.timeout().connect(|_| todo!());
+
+        Self {boardRect, cellLines: [hCellLines, vCellLines], startDelay}
     }
 }
 
