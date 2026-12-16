@@ -1,7 +1,10 @@
 {
     "cSpell.words": [
         "colors",
+        "DARKGRAY",
+        "LIGHTGRAY",
         "macroquad",
+        "proc",
         "tetrominos"
     ]
 }

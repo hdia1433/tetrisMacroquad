@@ -57,125 +57,125 @@ impl Drawable for Tetromino
         {
             TetrominoType::I => match self.orientation
             {
-                Orientation::Up => draw_rectangle(self.position.x - 30., self.position.y - 10., 80., 20., [52, 255, 235, 255].into()),
-                Orientation::Right => draw_rectangle(self.position.x + 10., self.position.y - 30., 20., 80., [52, 255, 235, 255].into()),
-                Orientation::Down => draw_rectangle(self.position.x  - 30., self.position.y + 10., 80., 20., [52, 255, 235, 255].into()),
-                Orientation::Left => draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 80., [52, 255, 235, 255].into()),
+                Orientation::Up => draw_rectangle(self.position.x - 51., self.position.y - 10., 136., 34., [52, 255, 235, 255].into()),
+                Orientation::Right => draw_rectangle(self.position.x + 10., self.position.y - 51., 34., 136., [52, 255, 235, 255].into()),
+                Orientation::Down => draw_rectangle(self.position.x  - 51., self.position.y + 10., 136., 34., [52, 255, 235, 255].into()),
+                Orientation::Left => draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 136., [52, 255, 235, 255].into()),
             },
             TetrominoType::J => match self.orientation
             {
                 Orientation::Up =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 60., 20., [4, 25, 212, 255].into());
-                    draw_rectangle(self.position.x - 30., self.position.y - 30., 20., 20., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 102., 34., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 51., 34., 34., [4, 25, 212, 255].into());
                 },
                 Orientation::Right =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 60., [4, 25, 212, 255].into());
-                    draw_rectangle(self.position.x + 10., self.position.y - 30., 20., 20., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 102., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x + 10., self.position.y - 51., 34., 34., [4, 25, 212, 255].into());
                 },
                 Orientation::Down =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 60., 20., [4, 25, 212, 255].into());
-                    draw_rectangle(self.position.x + 10., self.position.y + 10., 20., 20., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 102., 34., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x + 10., self.position.y + 10., 34., 34., [4, 25, 212, 255].into());
                 },
                 Orientation::Left =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 60., [4, 25, 212, 255].into());
-                    draw_rectangle(self.position.x - 30., self.position.y + 10., 20., 20., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 102., [4, 25, 212, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y + 10., 34., 34., [4, 25, 212, 255].into());
                 }
             },
             TetrominoType::L => match self.orientation
             {
                 Orientation::Up =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 60., 20., [252, 174, 5, 255].into());
-                    draw_rectangle(self.position.x + 10., self.position.y - 30., 20., 20., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 102., 34., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x + 10., self.position.y - 51., 34., 34., [252, 174, 5, 255].into());
                 },
                 Orientation::Right =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 60., [252, 174, 5, 255].into());
-                    draw_rectangle(self.position.x + 10., self.position.y + 10., 20., 20., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 102., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x + 10., self.position.y + 10., 34., 34., [252, 174, 5, 255].into());
                 },
                 Orientation::Down =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 60., 20., [252, 174, 5, 255].into());
-                    draw_rectangle(self.position.x - 30., self.position.y + 10., 20., 20., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 102., 34., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y + 10., 34., 34., [252, 174, 5, 255].into());
                 },
                 Orientation::Left =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y -30., 20., 60., [252, 174, 5, 255].into());
-                    draw_rectangle(self.position.x - 30., self.position.y - 30., 20., 20., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y -51., 34., 102., [252, 174, 5, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 51., 34., 34., [252, 174, 5, 255].into());
                 }
             },
-            TetrominoType::O => draw_rectangle(self.position.x - 10., self.position.y - 10., 40., 40., colors::YELLOW),
+            TetrominoType::O => draw_rectangle(self.position.x - 10., self.position.y - 10., 68., 68., colors::YELLOW),
             TetrominoType::S => match self.orientation
             {
                 Orientation::Up =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 40., 20., colors::GREEN);
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 40., 20., colors::GREEN);
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 68., 34., colors::GREEN);
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 68., 34., colors::GREEN);
                 },
                 Orientation::Right =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 40., colors::GREEN);
-                    draw_rectangle(self.position.x + 10., self.position.y - 10., 20., 40., colors::GREEN);
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 68., colors::GREEN);
+                    draw_rectangle(self.position.x + 10., self.position.y - 10., 34., 68., colors::GREEN);
                 },
                 Orientation::Down =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y + 10., 40., 20., colors::GREEN);
-                    draw_rectangle(self.position.x - 10., self.position.y - 10., 40., 20., colors::GREEN);
+                    draw_rectangle(self.position.x - 51., self.position.y + 10., 68., 34., colors::GREEN);
+                    draw_rectangle(self.position.x - 10., self.position.y - 10., 68., 34., colors::GREEN);
                 },
                 Orientation::Left =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 10., 20., 40., colors::GREEN);
-                    draw_rectangle(self.position.x - 30., self.position.y - 30., 20., 40., colors::GREEN);
+                    draw_rectangle(self.position.x - 10., self.position.y - 10., 34., 68., colors::GREEN);
+                    draw_rectangle(self.position.x - 51., self.position.y - 51., 34., 68., colors::GREEN);
                 }
             },
             TetrominoType::T => match self.orientation
             {
                 Orientation::Up =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 60., 20., [145, 5, 252, 255].into());
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 20., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 102., 34., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 34., [145, 5, 252, 255].into());
                 },
                 Orientation::Right =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 60., [145, 5, 252, 255].into());
-                    draw_rectangle(self.position.x + 10., self.position.y - 10., 20., 20., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 102., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x + 10., self.position.y - 10., 34., 34., [145, 5, 252, 255].into());
                 },
                 Orientation::Down =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 60., 20., [145, 5, 252, 255].into());
-                    draw_rectangle(self.position.x - 10., self.position.y + 10., 20., 20., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 102., 34., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y + 10., 34., 34., [145, 5, 252, 255].into());
                 },
                 Orientation::Left =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 60., [145, 5, 252, 255].into());
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 20., 20., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 102., [145, 5, 252, 255].into());
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 34., 34., [145, 5, 252, 255].into());
                 }
             },
             TetrominoType::Z => match self.orientation
             {
                 Orientation::Up =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 30., 40., 20., colors::RED);
-                    draw_rectangle(self.position.x - 10., self.position.y - 10., 40., 20., colors::RED);
+                    draw_rectangle(self.position.x - 51., self.position.y - 51., 68., 34., colors::RED);
+                    draw_rectangle(self.position.x - 10., self.position.y - 10., 68., 34., colors::RED);
                 },
                 Orientation::Right =>
                 {
-                    draw_rectangle(self.position.x + 10., self.position.y - 30., 20., 40., colors::RED);
-                    draw_rectangle(self.position.x - 10., self.position.y - 10., 20., 40., colors::RED);
+                    draw_rectangle(self.position.x + 10., self.position.y - 51., 34., 68., colors::RED);
+                    draw_rectangle(self.position.x - 10., self.position.y - 10., 34., 68., colors::RED);
                 },
                 Orientation::Down =>
                 {
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 40., 20., colors::RED);
-                    draw_rectangle(self.position.x - 10., self.position.y + 10., 40., 20., colors::RED);
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 68., 34., colors::RED);
+                    draw_rectangle(self.position.x - 10., self.position.y + 10., 68., 34., colors::RED);
                 },
                 Orientation::Left =>
                 {
-                    draw_rectangle(self.position.x - 10., self.position.y - 30., 20., 40., colors::RED);
-                    draw_rectangle(self.position.x - 30., self.position.y - 10., 20., 40., colors::RED);
+                    draw_rectangle(self.position.x - 10., self.position.y - 51., 34., 68., colors::RED);
+                    draw_rectangle(self.position.x - 51., self.position.y - 10., 34., 68., colors::RED);
                 }
             }
         }

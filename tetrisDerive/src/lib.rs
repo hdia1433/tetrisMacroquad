@@ -1,17 +1,20 @@
-pub fn add(left: u64, right: u64) -> u64
-{
-    left + right
-}
+#![allow(non_snake_case)]
 
-#[cfg(test)]
-mod tests
-{
-    use super::*;
+use proc_macro::TokenStream;
+use quote::quote;
+use syn::{DeriveInput, Ident};
 
-    #[test]
-    fn it_works()
+#[proc_macro_derive(Scene)]
+pub fn sceneDerive(items: TokenStream) -> TokenStream
+{
+    let ast: DeriveInput = syn::parse_macro_input!(items as DeriveInput);
+    let ident: Ident = ast.ident;
+
+    quote! 
     {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
+        impl Scene for #ident
+        {
+
+        }
+    }.into()
 }
